@@ -1,5 +1,7 @@
 # Job Applier & Tracker
 
+<img width="1440" height="900" alt="Screenshot 2026-07-18 at 04 59 13" src="https://github.com/user-attachments/assets/fe59fa0a-28ef-415d-8880-875f11df47ed" />
+
 Auto-discovers job postings matching your profile, scores them against your
 resume, and tracks them through a Kanban-style pipeline. Applies automatically
 for LinkedIn Easy Apply postings; everything else gets pre-filled but held
