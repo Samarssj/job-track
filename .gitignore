@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data — never commit your DB, browser session, or resume
+db/job_tracker.db
+scraper/.browser_profile/
+config/resume.txt
+
+# Secrets
+.env
+*.env
+
+# OS/editor
+.DS_Store
+.vscode/

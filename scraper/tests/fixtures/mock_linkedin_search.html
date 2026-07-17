@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head><title>Mock LinkedIn Jobs Search (authenticated view)</title></head>
+<body>
+<ul class="RandHashedListClassXYZ">
+
+  <li class="scaffold-layout__list-item" data-occludable-job-id="987654321">
+    <div>
+      <div data-job-id="987654321" class="job-card-container">
+        <div class="artdeco-entity-lockup__title">
+          <a class="job-card-container__link job-card-list__title--link hashedTitleClassAAA"
+             href="/jobs/view/987654321/?refId=xyz&trk=flagship3_search_srp_jobs">
+            <span aria-hidden="true"><strong>AI Engineer</strong></span>
+          </a>
+        </div>
+        <div class="artdeco-entity-lockup__subtitle">
+          <span class="hashedCompanyClassBBB">EXL Service</span>
+        </div>
+        <ul class="job-card-container__metadata-wrapper">
+          <li class="hashedLocationClassCCC"><span>Jammu, Jammu and Kashmir, India</span></li>
+        </ul>
+      </div>
+    </div>
+  </li>
+
+  <li class="scaffold-layout__list-item" data-occludable-job-id="111222333">
+    <div>
+      <div data-job-id="111222333" class="job-card-container">
+        <div class="artdeco-entity-lockup__title">
+          <a class="job-card-container__link job-card-list__title--link"
+             href="/jobs/view/111222333/?refId=abc">
+            <span aria-hidden="true"><strong>Machine Learning Engineer</strong></span>
+          </a>
+        </div>
+        <div class="artdeco-entity-lockup__subtitle">
+          <span>TestCorp Analytics</span>
+        </div>
+        <ul class="job-card-container__metadata-wrapper">
+          <li><span>Remote</span></li>
+        </ul>
+      </div>
+    </div>
+  </li>
+
+  <!-- Edge case: missing location (LinkedIn sometimes omits it) -->
+  <li class="scaffold-layout__list-item" data-occludable-job-id="444555666">
+    <div>
+      <div data-job-id="444555666" class="job-card-container">
+        <div class="artdeco-entity-lockup__title">
+          <a class="job-card-container__link job-card-list__title--link"
+             href="/jobs/view/444555666/?refId=def">
+            <span aria-hidden="true"><strong>Python Developer</strong></span>
+          </a>
+        </div>
+        <div class="artdeco-entity-lockup__subtitle">
+          <span>Startup Labs</span>
+        </div>
+      </div>
+    </div>
+  </li>
+
+  <!-- Edge case: promoted card with slightly different inner structure/whitespace -->
+  <li class="scaffold-layout__list-item" data-occludable-job-id="777888999">
+    <div>
+      <div data-job-id="777888999" class="job-card-container">
+        <div class="artdeco-entity-lockup__title">
+          <a class="job-card-container__link job-card-list__title--link"
+             href="/jobs/view/777888999/?refId=ghi&promoted=true">
+            <span aria-hidden="true"><strong>
+              Senior Backend Engineer
+            </strong></span>
+          </a>
+        </div>
+        <div class="artdeco-entity-lockup__subtitle">
+          <span>BigTech Inc</span>
+        </div>
+        <ul class="job-card-container__metadata-wrapper">
+          <li><span>Bengaluru, Karnataka, India</span></li>
+        </ul>
+      </div>
+    </div>
+  </li>
+
+  <!-- Edge case: malformed card with no link at all -- should be skipped -->
+  <li class="scaffold-layout__list-item" data-occludable-job-id="000000000">
+    <div>
+      <div data-job-id="000000000" class="job-card-container">
+        <div class="artdeco-entity-lockup__title">Ghost Listing With No Link</div>
+      </div>
+    </div>
+  </li>
+
+</ul>
+</body>
+</html>
