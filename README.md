@@ -12,7 +12,7 @@
 
 <p><strong>Discover relevant roles. Score them against your resume. Move every opportunity forward.</strong></p>
 
-<p><img src="https://github.com/user-attachments/assets/fe59fa0a-28ef-415d-8880-875f11df47ed" alt="JobTrack dashboard preview" width="900"></p>
+<p><img src="docs/assets/jobtrack-brown-theme.webp" alt="JobTrack dashboard preview in the brown and green theme" width="900"></p>
 
 </div>
 
